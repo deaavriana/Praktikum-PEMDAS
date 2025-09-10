@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class laprak1 {
-
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int penjumlahan, pengurangan, perkalian;
@@ -11,7 +10,7 @@ public class laprak1 {
         System.out.print("Masukkan angka pertama : ");
         int x = input.nextInt();
         // Input angka kedua
-        System.out.print("Masukkan angka kedua : ");
+        System.out.print("Masukkan angka kedua   : ");
         int y = input.nextInt();
 
         // Operasi aritmatika
@@ -23,7 +22,7 @@ public class laprak1 {
         // Output
         System.out.println("Hasil Penjumlahan : " + penjumlahan);
         System.out.println("Hasil Pengurangan : " + pengurangan);
-        System.out.println("Hasil Perkalian : " + perkalian);
-        System.out.println("Hasil Pembagaian : " + pembagian);
+        System.out.println("Hasil Perkalian   : " + perkalian);
+        System.out.println("Hasil Pembagaian  : " + pembagian);
     }
 }
